@@ -1,41 +1,26 @@
 {
-    "launch": {
-
-        "configurations": [],
-        "compounds": []
-    },
-    "files.exclude": {
-        "**/.*": true,
-        "libraries": true,
-        "requirements.txt": true,
-        "Projects/__pycache__": true,
-        "utils.py": true,
-        "README.md": true,
-    },
-    "git.confirmEmptyCommits": false,
-    "Lua.spell.dict": [
-        "exitonclick"
-    ],
-    "cSpell.customDictionaries": {
-        "custom-dictionary-workspace": {
-            "name": "custom-dictionary-workspace",
-            "path": "${workspaceFolder:Computational-Thinking-8}/.cspell/custom-dictionary-workspace.txt",
-            "addWords": true,
-            "scope": "workspace"
-        }
-    },
-    "git.useEditorAsCommitInput": false,
-    "workbench.commandPalette.showAskInChat": false,
-    "chat.agent.enabled": false,
-    "chat.agent.thinking.collapsedTools": "none",
-    "chat.agentSessionsViewLocation": "disabled",
-    "chat.allowAnonymousAccess": false,
-    "chat.checkpoints.enabled": false,
-    "chat.commandCenter.enabled": false,
-    "chat.detectParticipant.enabled": false,
+    "editor.fontSize": 20,
+    "terminal.integrated.allowInUntrustedWorkspace": true,
     "chat.disableAIFeatures": true,
-    "chat.editRequests": "none",
-    "chat.implicitContext.suggestedContext": false,
-    "chat.sendElementsToChat.enabled": false,
-    "chat.useCloudButtonV2": false,
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.edits.renderSideBySide": "never",
+    "editor.inlineSuggest.enabled": false,
+    "files.exclude": {
+        "__pycache__": true,
+        "**/.*": true,
+        "requirements.txt": true
+    },
+    "chat.agent.maxRequests": 0,
+    "chat.agent.enabled": false,
+    "chat.agent.sandbox.network.allowNetwork": false,
+    "chat.agent.sandbox.allowUnsandboxedCommands": false,
+    "chat.agent.sandbox.mcpServers": false,
+    "chat.agent.sandbox.lspServers": false,
+    "chat.agent.sandbox.credentials.authenticategit": false,
+    "chat.agent.sandbox.credentials.authenticategh": false,
+    "chat.agent.sandbox.fileSystem.allowDevToolAccess": false,
+    "chat.agent.collapseCompletedResponses": false,
+    "chat.checkpoints.enabled": false,
+    "chat.editRequests": "none"
 }
